@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity2"
+    android:orientation="vertical"
+    android:background="@drawable/fullbacgraund">
+
+    <TextView
+        android:id="@+id/marqueeText2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#63120202"
+        android:ellipsize="marquee"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:text="@string/all_top_notis2"
+        android:textColor="#F9F9FA"
+        android:textSize="20sp"
+        android:textStyle="italic"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_margin="40dp">
+
+        <Button
+            android:id="@+id/ex11"
+            android:layout_width="300dp"
+            android:layout_height="84dp"
+            android:backgroundTint="#FF0000"
+            android:text="@string/exam_genaral"
+            android:textColor="@color/white"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            />
+
+
+        <Button
+            android:id="@+id/ex22"
+            android:layout_width="300dp"
+            android:layout_height="84dp"
+            android:backgroundTint="#004CFF"
+            android:text="@string/exam_ubt"
+            android:textColor="@color/white"
+            android:textSize="40sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/ex33"
+            android:layout_width="300dp"
+            android:layout_height="84dp"
+            android:backgroundTint="#F80C00"
+            android:text="@string/exam_cbt"
+            android:textColor="@color/white"
+            android:textSize="40sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/ex44"
+            android:layout_width="300dp"
+            android:layout_height="84dp"
+            android:backgroundTint="#003EFD"
+            android:text="@string/exam_topik"
+            android:textColor="@color/white"
+            android:textSize="40sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/ex55"
+            android:layout_width="300dp"
+            android:layout_height="84dp"
+            android:backgroundTint="#FF0000"
+            android:text="@string/exam_Other"
+            android:textColor="@color/white"
+            android:textSize="40sp"
+            android:textStyle="bold" />
+
+
+    </LinearLayout>
+
+
+</LinearLayout>

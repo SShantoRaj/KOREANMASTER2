@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary Colors -->
+    <color name="colorPrimary">#6200EE</color> <!-- Purple -->
+    <color name="colorPrimaryDark">#3700B3</color> <!-- Darker Purple -->
+    <color name="colorAccent">#03DAC5</color> <!-- Teal -->
+    <color name="colorAccentDark">#7C4DFF</color> <!-- Darker Teal -->
+
+    <!-- Text and Background Colors -->
+    <color name="black">#000000</color>
+    <color name="colorBlack">#000000</color> <!-- (Duplicate, রাখা হলো কারণ কিছু জায়গায় হয়তো আলাদা reference আছে) -->
+    <color name="white">#FFFFFF</color>
+    <color name="colorGrey">#757575</color>
+    <color name="colorBackground">#F0F0F0</color> <!-- Background color for TextView, etc. -->
+    <color name="backgroundColor">#F5F5F5</color> <!-- Another background color -->
+
+    <!-- Button and UI Colors -->
+    <color name="colorSecondary">#03A9F4</color> <!-- Light Blue -->
+    <color name="colorTertiary">#FF5722</color> <!-- Red / Orange -->
+    <color name="material_dynamic_tertiary100">#FFEB3B</color> <!-- Yellow -->
+    <color name="material_dynamic_tertiary30">#FFF176</color> <!-- Light Yellow -->
+    <color name="material_dynamic_primary99">#E0E0E0</color> <!-- Light Grey for buttons -->
+
+    <!-- Custom Button Colors -->
+    <color name="buttonColor1">#FF0000</color> <!-- Red button -->
+    <color name="buttonColor2">#FF8A80</color> <!-- Light Red -->
+    <color name="buttonColor3">#FF4081</color> <!-- Pink -->
+
+    <!-- Miscellaneous -->
+    <color name="colorGreen">#4CAF50</color> <!-- Green -->
+    <color name="colorOrange">#FF9800</color> <!-- Orange -->
+    <color name="highlightColor">#FFEB3B</color> <!-- Yellow highlight -->
+    <color name="black_tertiary">#212121</color> <!-- Dark Grey -->
+
+</resources>
